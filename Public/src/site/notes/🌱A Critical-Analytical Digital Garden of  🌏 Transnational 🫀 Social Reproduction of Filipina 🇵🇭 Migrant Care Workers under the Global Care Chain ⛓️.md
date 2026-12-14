@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/a-critical-analytical-digital-garden-of-transnational-social-reproduction-of-filipina-migrant-care-workers-under-the-global-care-chain/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/a-critical-analytical-digital-garden-of-transnational-social-reproduction-of-filipina-migrant-care-workers-under-the-global-care-chain/","tags":["gardenEntry"],"dg-note-properties":{}}
 ---
 
 [[American Colonial Era and Post-U.S. Neocolonialism Structural Antecedents\|American Colonial Era and Post-U.S. Neocolonialism Structural Antecedents]],

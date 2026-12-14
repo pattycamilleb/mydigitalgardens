@@ -58,6 +58,10 @@ The default narratives of Filipina care and domestic workers include: [[passivit
 
 Now, scholars tend to employ a [[critical theory\|critical theory]] perspective only after the fact, as if there is a certain amount of history that needs to occur before it can be “looked back on.” However, rather than being realized only after the fact, [[Counter-Narratives\|Counter-Narratives]] and forms of resistance indeed ran parallel throughout the history, from the [[American Colonial Era and Post-U.S. Neocolonialism Structural Antecedents\|American Colonial Era and Post-U.S. Neocolonialism Structural Antecedents]], through the [[Marcos regime\|Marcos regime]]. These [[Counter-Narratives\|Counter-Narratives]] take shape in different forms of media, written and visual, from [[films and literature\|films and literature]] to academic scholarship, [[diasporic student press\|diasporic student press]], and [[guerilla/activism theatre\|guerilla/activism theatre]], and [[grassroots organizing\|grassroots organizing]], all of which have been threaded throughout this [[political-economic\|political-economic]] history.
 
+[[critical theory\|critical theory]] lens: 
+[[feminist political economy\|feminist political economy]] lens: 
+
+
 ---
 **Summary** 
 This digital garden focused on [[feminist political economy\|feminist political economy]] of [[Filipina Migrant Care Workers\|Filipina Migrant Care Workers]] role in the global care chain not being borne just from [[contemporary international labor markets (post-Labor code)\|contemporary international labor markets (post-Labor code)]] but having been primed by nearly a century of political and economic structures that have evolved to perpetuate this transnational labor dynamic up to today, as well as bringing to light the counternarratives and acts of resistance that have been threaded throughout the history. 
